@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fare Share</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>🍲 Fare Share</h1>
+  <p>Share excess food. Reduce waste. Help people.</p>
+</header>
+
+<section class="form-section">
+  <h2>Post Excess Food</h2>
+  <input id="foodName" placeholder="Food Name">
+  <input id="quantity" placeholder="Quantity (plates)">
+  <input id="price" placeholder="Price (₹ or FREE)">
+  <input id="location" placeholder="Pickup Location">
+  <button onclick="addFood()">Post Food</button>
+</section>
+
+<section>
+  <h2>Available Food Nearby</h2>
+  <div id="foodList" class="food-list"></div>
+</section>
+
+<footer>
+  <p>Fare Share Prototype – Reduce Food Waste 🌍</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
